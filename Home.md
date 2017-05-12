@@ -40,5 +40,27 @@ import fr.coppernic.cpcframework.cpcpowermgmt.cone.PowerMgmt.ModelsCone;
 import fr.coppernic.cpcframework.cpcpowermgmt.cone.PowerMgmt.PeripheralTypesCone;
 ```
 
+### Declare a PowerMgmt object
 
+```groovy
+private PowerMgmt mPowerMgmt;
+```
+
+### Instantiate the PowerMgmt object
+
+```groovy
+mPowerMgmt = new PowerMgmt(this);
+```
+
+### Power on RFID reader and wait 500ms for the reader to be initialized
+
+```groovy
+mPowerMgmt.setPower(PowerMgmt.PeripheralTypesCone.RfidSc,
+                PowerMgmt.ManufacturersCone.Ask,
+                PowerMgmt.ModelsCone.Ucm108,
+                PowerMgmt.InterfacesCone.ExpansionPort,
+                on);
+
+SystemClock.sleep(500);
+```
 
