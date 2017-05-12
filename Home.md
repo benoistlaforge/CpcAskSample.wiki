@@ -95,3 +95,4 @@ mReader.cscOpen(CpcDefinitions.ASK_READER_PORT, 115200, false);
 StringBuilder sb = new StringBuilder();
 mReader.cscVersionCsc(sb);
 ```
+Reader is now ready for action!
