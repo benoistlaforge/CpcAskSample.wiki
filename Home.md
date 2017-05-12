@@ -3,10 +3,10 @@ ASK RFID reader on C-One
 
 In this article, we will explain how to manage power state of the ASK RFID reader, and access the firmware version of the reader.
 
-Required libraries
-------------------
+Add CpcPowerMgmt and CpcAsk to your project
+-------------------------------------------
 
-Specify the Coppernic Maven repository in the project-level build.gradle file:
+1. Specify the Coppernic Maven repository in the project-level build.gradle file:
 
 ```groovy
 allprojects {
@@ -17,7 +17,7 @@ allprojects {
 }
 ```
 
-Then add the libraries as dependencies in your module-level build.gradle file:
+2. Add the libraries as dependencies in your module-level build.gradle file:
 
 ```groovy
 dependencies {
