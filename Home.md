@@ -59,8 +59,39 @@ mPowerMgmt.setPower(PowerMgmt.PeripheralTypesCone.RfidSc,
                 PowerMgmt.ManufacturersCone.Ask,
                 PowerMgmt.ModelsCone.Ucm108,
                 PowerMgmt.InterfacesCone.ExpansionPort,
-                on);
+                true);
 
 SystemClock.sleep(500);
 ```
+RFID reader 
+-----------
 
+1. Declare a Reader object
+
+```groovy
+private Reader mReader;
+```
+
+2. Instantiate the Reader object
+
+```groovy
+Reader.getInstance(this, new OnGetReaderInstanceListener() {
+            @Override
+            public void OnGetReaderInstance(Reader reader) {
+                mReader = reader;
+            }
+        });
+```
+
+3. Open communication with reader
+
+```groovy
+mReader.cscOpen(CpcDefinitions.ASK_READER_PORT, 115200, false);
+```
+
+4. Gets the firmware version of the reader
+
+```groovy
+StringBuilder sb = new StringBuilder();
+mReader.cscVersionCsc(sb);
+```
