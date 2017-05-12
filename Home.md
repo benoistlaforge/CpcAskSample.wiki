@@ -21,8 +21,8 @@ Then add the libraries as dependencies in your module-level build.gradle file:
 
 ```groovy
 dependencies {
-compile 'fr.coppernic.cpcframework.cpcpowermgmt:CpcPowerMgmt:3.6.0'
-compile 'fr.coppernic.cpcframework.cpcask:CpcAsk:2.0.4'
+    compile 'fr.coppernic.cpcframework.cpcpowermgmt:CpcPowerMgmt:3.6.0'
+    compile 'fr.coppernic.cpcframework.cpcask:CpcAsk:2.0.4'
 }
 ```
 
